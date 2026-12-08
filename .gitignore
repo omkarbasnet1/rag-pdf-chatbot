@@ -1,0 +1,17 @@
+# Vector database created when you run the chatbot
+vector_db/
+
+# Secrets - never upload your API key
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Your own PDFs (remove this line if you want to include a sample PDF)
+*.pdf
