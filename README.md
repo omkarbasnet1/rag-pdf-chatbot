@@ -67,20 +67,35 @@ Groq retires models from time to time; see the current list at <https://console.
 ## Example session
 
 ```
-Processed 42 chunks from the PDF.
+Loaded PDF: L1-Introduction (1).pdf
 
-Loaded PDF: company_handbook.pdf
+What is your question? (or 'quit' to exit): What is the background  on Artificial Intelligence?
 
-What is your question? (or 'quit' to exit): How many vacation days do new employees get?
+Chatbot Response: The background on Artificial Intelligence covered in the course includes a brief history that starts with the **gestation period (1943‑1955)**, driven by two main motivations:
 
-Chatbot Response: New employees receive 15 paid vacation days per year, which increases to 20 days after three years of service.
+* **From the brain** – early work such as **McCulloch and Pitts’ model of artificial neurons** and **Minsky’s computer built on neurons**.
+* **From the computer** – **Alan Turing’s “Computing Machinery and Intelligence”** paper.
+
+The field’s formal birth occurred in **1956** with the **Dartmouth workshop** (a two‑month meeting of ten attendees that coined the term “Artificial Intelligence”) and the development of **Newell and Simon’s Logic Theorist**.
 
 What is your question? (or 'quit' to exit): Who won the 2022 World Cup?
 
 Chatbot Response: I don't know.
 
+What is your question? (or 'quit' to exit): What is AI?
+
+Chatbot Response: AI is the effort to mimic or achieve human intelligence using computers.  It is often described in terms of different perspectives, such as systems that act humanly, think humanly, act rationally, or think rationally.
+
+What is your question? (or 'quit' to exit): tell me about Thinking humanly: cognitive  modelin
+
+Chatbot Response: Thinking humanly — cognitive modeling is about understanding how humans think.  According to the course material, this is explored by:
+
+* Asking **how humans think** and investigating it through **introspection** (e.g., thinking aloud) and **psychological experiments**.  
+* Using **cognitive science** to build **theories of mind** that are expressed as **computer models**.  
+* Applying **experimental techniques from psychology** to test and refine those models.
+
 What is your question? (or 'quit' to exit): quit
-Exiting the chatbot. Have a nice day!
+Exiting the chatbot. Have a nice day!!
 ```
 
 *(Illustrative example; answers depend on the PDF you upload.)*
